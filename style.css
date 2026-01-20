@@ -1,0 +1,275 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background: linear-gradient(to bottom, #3B7EA8, #1E2A4A);
+}
+main{
+    margin-left: 15%;
+    margin-right: 15%;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    
+
+}
+.title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.title img{
+    width: 200px;
+    height: 200px;
+    transition: 0.3s;
+}
+.title img:hover{
+    scale: 1.1;
+    transition: 0.3s;
+
+}
+.title p{
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 35px;
+    font-weight: 900;
+    font-size: 20px;
+    color: #1E2A4A;
+    text-align: center;
+    
+}
+.buy{
+    border: 2px solid #1E2A4A;
+    border-radius: 30px;
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    align-content: center;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    background-color: #3B7EA8;
+    color: white;
+    margin-top: 20px;
+    transition: 0.3s;
+    margin: 0 auto;
+}
+.buy:hover{
+    background-color: #1E2A4A;
+    transition: 0.3s;
+    cursor: pointer;
+    scale: 1.1;
+}
+.explain{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 300px;
+    text-align: center;
+}
+.explain > div {
+    width: 50%;
+}
+.text{
+    display: grid;
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 5%;
+    font-size: 18px;
+    line-height: 1.3;
+    box-shadow: 3px 3px 3px 3px rgba(0, 0, 0, 0.5);
+}
+.text h2{
+    color: #1E2A4A;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+.text p{
+    margin-bottom: 15px;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-weight: 700;
+}
+.video{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 400px;
+
+    margin-top: 15%;
+}
+video{
+    width: 600px;
+    border-radius: 40px;
+    box-shadow: -2px 2px 1px 2px rgba(59, 126, 168, 0.5);
+}
+
+.video h2{
+    margin-bottom: 20px;
+    color: #1E2A4A;
+}
+
+.group{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.dicas{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin-top: 20%;
+}
+.dicas .text, .dicas .text h2{
+    background-color: #3B7EA8;
+    color: white;
+    width: 250px;
+    
+}
+.price{
+    width: 500px;
+    height: 600px;
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 15%;
+    border-radius: 20px ;
+
+}
+.valor{
+    display: flex;
+    flex-direction: column;
+}
+.valor h3{
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: -10px;
+}
+.price .text{
+    color: white;
+    background-color: #3B7EA8;
+    box-shadow: 2px 2px 2px 2px rgba(30, 42, 74, 0.8);
+    height: 500px;
+        line-height: 1.2;
+}
+.price p{
+    text-align: justify ;
+
+}
+.price .buy{
+    background-color: #f4f4f4;
+    color: #1E2A4A;
+}
+.price .buy:hover{
+    background-color: #1E2A4A;
+    color: white;
+}
+.contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+footer{
+   
+    text-align: center;
+    background-color:  #f4f4f4;
+    box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.5);
+
+}
+footer a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #1E2A4A;
+    font-weight: 600;
+    margin: 10px;
+    transition: 0.3s;
+}
+footer a:hover{
+    color: #3B7EA8;
+    transition: 0.3s;
+    scale: 1.1;
+}
+footer img{
+    width: 30px;
+    height: 30px;
+    margin-left: 5px;
+}
+.aviso{
+    display: flex;
+    flex-direction: column;
+}
+.aviso p{
+    font-size: 12px;
+    color: rgb(75, 75, 75);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: justify;
+    margin-left: 15%;
+    width: 350px;
+}
+.sobre{
+     display: flex;
+    justify-content: space-evenly;
+    margin: 0;
+}
+.sobre h1,h2{
+    margin-top: 30px;
+    color: rgb(75, 75, 75);
+}
+.copyrigth{
+    margin-top: 100px;
+}
+
+@media (max-width: 1000px){
+    main{
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+    .explain{
+        display: flex;
+        flex-direction: column;
+        height: 550px;
+        width: 100%;
+        margin-top: 30px;
+    }
+    .explain > div {
+        width: 300px;
+        margin: 0 auto;
+  
+    }
+    video{
+        width: 100%;
+    }
+    .dicas{
+        flex-direction: column;
+        align-items: center;
+    }
+    .price{
+        width: 300px;
+    }
+    .sobre{
+        flex-direction: column;
+    }
+    .aviso p{
+        margin-left: 5%;
+        width: 90%;
+    }
+
+}
+@media(max-width: 1400px){
+    .video video{
+        width: 80%;
+    }
+    .dicas{
+        flex-direction: column;
+        align-items: center;
+        margin-top: 30%;
+    }
+}
